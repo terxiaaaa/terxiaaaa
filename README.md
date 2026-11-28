@@ -1,2 +1,2 @@
-<img align="right" src="/photos.jpg" width="320" />
-<img src="/github-metrics.svg" width="480" />
+<img a<img align="right" src="/photos.jpg" width="32%" />
+<img src="/github-metrics.svg" width="65%" />

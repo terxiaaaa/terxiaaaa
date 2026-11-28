@@ -1,9 +1,6 @@
-# Visit https://github.com/lowlighter/metrics#-documentation for full reference
 name: Metrics
 on:
-  # Update otomatis setiap 12 jam (hemat kuota GitHub Actions)
   schedule: [{cron: "0 */12 * * *"}]
-  # Jalankan manual lewat tab Actions
   workflow_dispatch:
 jobs:
   github-metrics:
@@ -14,8 +11,6 @@ jobs:
       - uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
-
-          # Options
           user: terxiaaaa
           template: classic
           base: header, activity, community, repositories, metadata
